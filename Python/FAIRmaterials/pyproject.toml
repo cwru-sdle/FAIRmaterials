@@ -1,6 +1,6 @@
 [project]
 name = "FAIRmaterials"
-version = "0.5.1"
+version = "0.5.0"
 description = "Add, query, compare, validate and plot MDS-Onto JSON-LD files, and convert CSV class sheets to Turtle"
 authors = [
     {name = "Erika Barcelos",email = "ebi14@case.edu"},
