@@ -1,0 +1,77 @@
+/* as in the course slides: a blue first-level heading */
+h1 {
+  color: #003071;
+}
+body[data-theme="dark"] h1 {
+  color: #9ec5ff;
+}
+@media (prefers-color-scheme: dark) {
+  body:not([data-theme="light"]) h1 {
+    color: #9ec5ff;
+  }
+}
+
+/* inline code looks like the orange data-value boxes in the graph viewer */
+code.literal {
+  background: rgba(244, 124, 40, .12);
+  color: #9a4310;
+  border: 1px solid rgba(244, 124, 40, .35);
+}
+body[data-theme="dark"] code.literal {
+  background: rgba(244, 124, 40, .2);
+  color: #ffb27a;
+}
+@media (prefers-color-scheme: dark) {
+  body:not([data-theme="light"]) code.literal {
+    background: rgba(244, 124, 40, .2);
+    color: #ffb27a;
+  }
+}
+
+/* tables: light horizontal rules instead of boxes */
+table.docutils {
+  border: none;
+  border-collapse: collapse;
+  width: 100%;
+}
+table.docutils th {
+  text-align: left;
+  border: none;
+  border-bottom: 2px solid var(--color-background-border);
+  background: transparent;
+}
+table.docutils td {
+  border: none;
+  border-bottom: 1px solid var(--color-background-border);
+}
+
+/* code blocks: a teal rule on the left, like an edge in the graph viewer */
+div.highlight {
+  border-left: 3px solid #24a0a4;
+  border-radius: 0 6px 6px 0;
+}
+
+/* headings and spacing */
+article h2 {
+  margin-top: 2.2rem;
+  padding-top: .6rem;
+  border-top: 1px solid var(--color-background-border);
+}
+.sidebar-brand-text {
+  display: none;
+}
+
+/* the logo has a white background: on a dark page it becomes a deliberate white card */
+.sidebar-logo {
+  border-radius: 8px;
+}
+body[data-theme="dark"] .sidebar-logo {
+  background: #ffffff;
+  padding: 8px 10px;
+}
+@media (prefers-color-scheme: dark) {
+  body:not([data-theme="light"]) .sidebar-logo {
+    background: #ffffff;
+    padding: 8px 10px;
+  }
+}
